@@ -1,0 +1,15 @@
+metric,value
+total_students,4
+total_teachers,3
+total_notices,2
+avg_gpa,7.07
+avg_attendance,70.0
+
+student_status,count
+Unknown,2
+99,2
+
+teacher_qualification,count
+"B.tech, M.tech",1
+Btech,1
+"BBA, MBA",1
